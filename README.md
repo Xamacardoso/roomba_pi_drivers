@@ -62,12 +62,16 @@ Crie um workspace e clone o repositório:
 mkdir -p ~/roomba_ws/src
 cd ~/roomba_ws/src
 git clone https://github.com/Xamacardoso/roomba_pi_drivers.git
+```
+
 Compile o pacote:
 
 ```bash
 cd ~/roomba_ws
 colcon build --packages-select roomba_pi_drivers
 source install/setup.bash
+```
+
 Inicie o driver do motor:
 
 ```bash
